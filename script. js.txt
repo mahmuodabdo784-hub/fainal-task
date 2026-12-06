@@ -1,0 +1,42 @@
+function hideIntro(){
+  document.getElementById('introBox').style.display = 'none';
+}
+function showIntro(){
+  document.getElementById('introBox').style.display = 'block';
+}
+function showName(){
+  document.getElementById('myName').style.display = 'block';
+  document.getElementById('myId').style.display = 'block';
+}
+function hideName(){
+  document.getElementById('myName').style.display = 'none';
+  document.getElementById('myId').style.display = 'none';
+}
+function sayHello(){
+  document.getElementById('welcome').textContent = 'أهلاً بيكم في بحث JavaScript ❤️';
+}
+function hideTable(){
+  document.getElementById('myTable').style.display = 'none';
+}
+function showTable(){
+  document.getElementById('myTable').style.display = 'table';
+}
+function changeColors(){
+  document.getElementById('myTable').style.background = '#FFCDD2';
+  alert('غيرنا لون الجدول');
+}
+function darkMode(){
+  document.body.classList.toggle('dark');
+}
+function showCode(){
+  var c = document.getElementById('code');
+  if(c.style.display === 'none'){ c.style.display = 'block'; }
+  else { c.style.display = 'none'; }
+}
+function bigText(){
+  if(document.body.style.fontSize === '20px'){
+    document.body.style.fontSize = '16px';
+  } else {
+    document.body.style.fontSize = '20px';
+  }
+}
